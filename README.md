@@ -1,8 +1,7 @@
 # Healthy Aging Research Summary
 
-**Prepared for:** Amy  
 **Research Date:** February 2026  
-**Compiled by:** Scout 🔍
+**Compiled by:** Scout 🔍 | Verified by Checker 🔎
 
 ---
 
