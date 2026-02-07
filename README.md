@@ -12,7 +12,6 @@ Evidence-based research on longevity, brain health, and preventive wellness.
 |-------|---------------|-------------|
 | **Leg Strength & Brain Health** | ✅ Strong | Twin study: leg power predicts cognitive aging |
 | **Pelvic Floor Training** | ✅ Strong | Kegels are gold standard; add hip/glute work |
-| **Aluminum & Alzheimer's** | ⚠️ Inconclusive | Switch to aluminum-free is low-risk precaution |
 | **Cholesterol & Fertility** | ⚠️ Theoretical | Nutrient-dense diet good, but not a "cure" |
 
 ---
@@ -74,38 +73,6 @@ Evidence-based research on longevity, brain health, and preventive wellness.
 
 ---
 
-## 🧴 Aluminum Deodorant & Alzheimer's
-
-**Bottom line:** Evidence is weak/inconclusive, but switching is zero-risk.
-
-### The Case-Control Study (PMID 2319278, 1990)
-- 130 matched pairs (Alzheimer's cases vs controls)
-- **Aluminum antiperspirant users:**
-  - Overall OR: 1.6 (95% CI: 1.04-2.4)
-  - Highest use tertile: OR 3.2
-  - Dose-response trend (p = 0.03)
-- Authors called results "provocative but inconclusive"
-
-### Systematic Review (PMID 25233067, 2014)
-- "No consistent and convincing evidence to associate aluminum in food and drinking water with Alzheimer's"
-
-### What We Know
-- Aluminum IS found in Alzheimer's brain plaques
-- Whether it's cause or consequence is unclear
-- Major health bodies say evidence is insufficient
-
-### The Precautionary Take
-| Factor | Reality |
-|--------|---------|
-| Risk of switching to aluminum-free | Zero |
-| Cost difference | Minimal |
-| Potential benefit | Unknown but possible |
-| Downside | None |
-
-**If it gives you peace of mind, switch.** Native, Schmidt's, and other brands work well.
-
----
-
 ## 🥚 Cholesterol, Organ Meats & Fertility
 
 **Bottom line:** Nutrient-dense diet is good, but "cures infertility" overstates the evidence.
@@ -148,10 +115,9 @@ These aren't random — they connect:
 
 1. **Leg strength** → Better circulation, hormone regulation, metabolic health
 2. **Pelvic floor health** → Core stability, supports leg training
-3. **Reducing toxin exposure** → Less oxidative stress on all systems
-4. **Nutrient-dense diet** → Provides building blocks for hormones, neurotransmitters, muscle
+3. **Nutrient-dense diet** → Provides building blocks for hormones, neurotransmitters, muscle
 
-**The theme:** Build a strong, well-nourished, low-toxin body for long-term health.
+**The theme:** Build a strong, well-nourished body for long-term health.
 
 ---
 
